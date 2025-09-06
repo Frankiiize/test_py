@@ -1,10 +1,11 @@
 try:
   num = int(input("ingresa un numero: "))
 
+  multiplyTable = [1,2,3,4,5,6,7,8,9,10]
+  
   def multiply(n):
-    multiplyTable = [1,2,3,4,5,6,7,8,9,10]
     for m in multiplyTable:
-      print(f"{m * n}")
+      print(f"{n} x {m} = {n * m}")
 
   multiply(num)
 except ValueError:

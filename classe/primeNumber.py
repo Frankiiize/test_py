@@ -1,3 +1,7 @@
+#Si el número es 2, es primo
+#Para un número dado 'n', divide 'n' por todos los números enteros desde 2 hasta la raíz cuadrada de 'n,Para un número dado 'n',
+#  divide 'n' por todos los números enteros desde 2 hasta la raíz cuadrada de 'n
+#Para un número dado 'n', divide 'n' por todos los números enteros desde 2 hasta la raíz cuadrada de 'n
 try:
     num = int(input("Ingresa un número: "))
 
